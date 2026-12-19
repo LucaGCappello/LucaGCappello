@@ -31,9 +31,9 @@ Some commercial work is private. These summaries describe my engineering focus w
 
 ## GitHub activity
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" width="896" alt="GitHub activity dashboard with public repository count, contribution calendar, active days and primary repository languages"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" width="896" alt="GitHub activity dashboard with visible contributions, anonymous private contribution count and active days"></picture>
 
-_Automatically refreshed daily. Repository language metrics describe public, non-fork, non-archived repositories, not skill levels._
+_Automatically refreshed daily. Private contributions are shown only as anonymous counts allowed by GitHub profile settings; no private repository names, commit details or code are requested. The private count is not added to the calendar total._
 
 ## Let's build
 
