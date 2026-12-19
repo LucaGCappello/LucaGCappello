@@ -19,7 +19,7 @@ Currently developing commercial software at **Zillion Business** and studying Co
 ## Selected work
 
 <a href="case-studies/nexta-systems.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nexta-dark.svg"><img src="assets/nexta-light.svg" width="412" alt="Nexta Agency — business systems, CRM and workflow automation"></picture></a>
-<a href="https://github.com/LucaGCappello/Zillion-Business"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/zillion-dark.svg"><img src="assets/zillion-light.svg" width="412" alt="Zillion Business — commercial websites and integrations"></picture></a>
+<a href="case-studies/zillion-engineering.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/zillion-dark.svg"><img src="assets/zillion-light.svg" width="412" alt="Zillion Business — commercial websites and integrations"></picture></a>
 <a href="case-studies/automation.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/automation-dark.svg"><img src="assets/automation-light.svg" width="412" alt="Engineering focus — AI automation and integration workflows"></picture></a>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hackathons-dark.svg"><img src="assets/hackathons-light.svg" width="412" alt="Community — Bytes4Future Hackathon winner and Web Summit Hackathon participant"></picture>
 
@@ -37,7 +37,7 @@ _Automatically refreshed daily. Repository language metrics describe public, non
 
 ## Let's build
 
-I'm particularly interested in building software where product engineering, data and AI automation intersect. For collaboration, connect with me on [LinkedIn](https://www.linkedin.com/in/luca-gcappello/) or explore my [public repositories](https://github.com/LucaGCappello?tab=repositories).
+I'm particularly interested in building software where product engineering, data and AI automation intersect. For collaboration, connect with me on [LinkedIn](https://www.linkedin.com/in/luca-gcappello/) or explore the [selected work](#selected-work) above.
 
 ---
 
